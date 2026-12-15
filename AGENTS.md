@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All visible copy lives in the `en` and `uz` dictionaries in `src/lib/i18n.tsx` and is read with `useI18n()`; never hard-code text in components. Why: the language switcher must change everything.
+- Future projects are added as entries in `src/lib/projects.ts`; the Projects section shows the empty state while that list is empty. Why: no invented projects.
+- Brand marks (tech logos, GitHub, Telegram) come from `src/components/portfolio/brand-icons.tsx`, other icons from lucide-react. Why: lucide has no brand icons.
+- Page sections are components in `src/components/portfolio/`, composed in `src/routes/index.tsx`.
